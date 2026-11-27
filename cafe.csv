@@ -12,4 +12,4 @@ data;produto;categoria;quantidade;preco_unitario;vendedor;forma_pagamento
 2026-04-22;Bolo de Cenoura (fatia);Doces;30;8.00;Bruno;Dinheiro
 2026-04-24;Pão de Queijo;Salgados;70;5.00;Carla;Pix
 2026-04-27;Cappuccino;Bebidas;38;9.50;Ana;Cartão
-2026-04-29;Café em Grãos 250g;Produtos
+2026-04-29;Café em Grãos 250g;Produtos Embalados;[PREENCHER_QTD];32.00;[PREENCHER_VENDEDOR];[PREENCHER_PAGAMENTO]
