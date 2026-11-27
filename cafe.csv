@@ -1,0 +1,15 @@
+data;produto;categoria;quantidade;preco_unitario;vendedor;forma_pagamento
+2026-04-01;Café Expresso;Bebidas;40;6.00;Ana;Cartão
+2026-04-02;Cappuccino;Bebidas;30;9.50;Bruno;Pix
+2026-04-03;Pão de Queijo;Salgados;60;5.00;Ana;Dinheiro
+2026-04-06;Bolo de Cenoura (fatia);Doces;25;8.00;Carla;Cartão
+2026-04-08;Café em Grãos 250g;Produtos Embalados;20;32.00;Bruno;Pix
+2026-04-10;Sanduíche Natural;Salgados;35;14.00;Carla;Cartão
+2026-04-13;Café Expresso;Bebidas;55;6.00;Ana;Pix
+2026-04-15;Cappuccino;Bebidas;45;9.50;Bruno;Cartão
+2026-04-17;Café em Grãos 250g;Produtos Embalados;28;32.00;Carla;Pix
+2026-04-20;Sanduíche Natural;Salgados;40;14.00;Ana;Cartão
+2026-04-22;Bolo de Cenoura (fatia);Doces;30;8.00;Bruno;Dinheiro
+2026-04-24;Pão de Queijo;Salgados;70;5.00;Carla;Pix
+2026-04-27;Cappuccino;Bebidas;38;9.50;Ana;Cartão
+2026-04-29;Café em Grãos 250g;Produtos
