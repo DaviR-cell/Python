@@ -1,0 +1,8 @@
+{
+  "empresa": "Café Aroma Bom",
+  "periodo": "abril de 2026",
+  "meta_faturamento": 5500.00,
+  "orcamento_despesas": 3800.00,
+  "categorias": ["Bebidas", "Salgados", "Doces", "Produtos Embalados"],
+  "unidades": ["Loja Centro"]
+}
